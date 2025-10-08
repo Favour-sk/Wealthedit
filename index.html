@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wealth Edit | Video Editor</title>
+
+  <!-- Font Awesome for social & WhatsApp icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+  />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <img src="logo.jpeg" alt="Wealth Edit Logo" />
+    <ul>
+      <li><a href="#reel">Reel</a></li>
+      <li><a href="#photo">Photo</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="your-background-video.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-content">
+      <h1>Wealth Edit</h1>
+      <p>Creative Video Editor | Turning stories into visuals that connect</p>
+      <a href="#reel" class="btn">🎬 Watch My Reel</a>
+    </div>
+  </header>
+
+  <!-- DEMO REEL -->
+  <section id="reel">
+    <h2>Featured Demo Reel</h2>
+
+    <div class="reel-header fade-in">
+      <img src="editing.jpeg" alt="Reel Header Image" />
+    </div>
+
+    <div class="video-wrapper fade-in">
+      <video controls poster="thumbnail.jpg">
+        <source src="project3.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <p>A quick look at my favorite edits — from cinematic storytelling to short-form content.</p>
+  </section>
+
+  <!-- FEATURED PHOTO -->
+  <section id="photo" class="photo-section fade-in">
+    <h2>Behind the Edit</h2>
+    <img src="image.jpeg" alt="Wealth Ehimwenma" />
+    <p>I bring stories to life through creative visuals and editing that inspire emotion and connection.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>Hey, I’m <strong>Wealth Ehimwenma</strong> — a passionate video editor and visual storyteller.  
+      I specialize in editing cinematic reels, YouTube videos, and short-form content that inspire emotion and connection.  
+      With experience in VN Editor, After Effects, CapCut Pro, and Canva, I turn raw clips into polished, professional visuals that communicate your message.</p>
+    <p>When I’m not editing, I enjoy learning new techniques and experimenting with storytelling styles to push my creativity further.</p>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="portfolio fade-in">
+    <h2>Portfolio</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <video controls poster="thumb1.jpg">
+          <source src="promotion.mp4" type="video/mp4" />
+        </video>
+        <h3>Project Title 1</h3>
+        <p>Social Media Ad | Color Grading & Transitions</p>
+      </div>
+
+      <div class="video-card">
+        <video controls poster="thumb2.jpg">
+          <source src="motiongraphics.mp4" type="video/mp4" />
+        </video>
+        <h3>Project Title 2</h3>
+        <p>Motion Graphic | Sync & VFX</p>
+      </div>
+
+      <div class="video-card">
+        <video controls poster="thumb3.jpg">
+          <source src="project1.mp4" type="video/mp4" />
+        </video>
+        <h3>Project Title 3</h3>
+        <p>YouTube Edit | Storytelling & Sound Design</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Let’s Work Together</h2>
+    <p>Ready to bring your vision to life? Reach out below 👇</p>
+
+    <div class="contact-buttons">
+      <!-- Email -->
+      <a href="mailto:ehimwenmawealth@gmail.com" class="btn">📧 Email Me</a>
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/2349159837086" target="_blank" class="btn whatsapp">
+        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+    </div>
+
+    <!-- SOCIAL LINKS -->
+    <div class="social-links">
+      <a href="https://www.instagram.com/wealth_edit21" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/@yourchannel" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.tiktok.com/@wealthediting0" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Wealth Edit | Video Editor</p>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/2349159837086" target="_blank" class="floating-whatsapp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- SCROLL ANIMATION SCRIPT -->
+  <script>
+    const faders = document.querySelectorAll(".fade-in");
+    const appearOptions = { threshold: 0.2 };
+
+    const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    faders.forEach((fader) => {
+      appearOnScroll.observe(fader);
+    });
+  </script>
+</body>
+</html>
